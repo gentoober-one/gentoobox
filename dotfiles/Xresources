@@ -2,7 +2,7 @@
 !
 ! Remember to run `xrdb < .Xresources` after changing anything.
 !
-! Gentoober <gentoober@gmail.com>
+! Gentoober <contato@gentoober.com.br>
 
 ! Set the default UI font (menus, toolbar, etc)
 XTerm*XftFont:                  Literation Mono NerdFont Propo:size=11:antialias=true:style=Regular
